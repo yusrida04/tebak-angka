@@ -1,0 +1,119 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 400px;
+  width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: 'Holyrose Sale', sans-serif;
+}
+
+.container{
+  border-radius: 8px;
+  border: 2px solid #FBEFEF;
+  display: flex;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center; /* Memusatkan secara horizontal */
+  align-items: center;     /* Memusatkan secara vertikal */
+}
+#kotak-tebak{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-direction: row;
+  width: 100%;
+}
+
+.container input {
+  flex: 1; 
+  padding: 8px; 
+  box-sizing: border-box;
+  outline: none; 
+  border-radius: 8px;
+  border: 2px solid #F9DFDF;
+}
+
+#tebak{
+  padding: 8px;
+  background-color: #F5AFAF;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: black;
+}
+
+#feedback{
+  font-size: 18px;
+  color: black;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #F9DFDF;
+  text-align: center;
+    padding: 10px;
+}
+
+#hasil{
+  font-size: 20px;
+  color: red;
+  font-weight: bold;
+}
+
+.sisa-nyawa{
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #F9DFDF;
+  padding: 8px;
+} 
+
+#nyawa {
+  text-align: right;
+  position: relative;
+}
+
+
+#nyawa::before {
+    content: "❤️❤️❤️❤️❤️"; /* Default 5 love */
+}
+
+.judul{
+  font-size: 30px;
+  margin-bottom: -20px;
+  text-align: center;
+
+}
+
+input, textarea, select, button {
+  font-family: inherit;
+}
+
+.info{
+  margin-bottom: -5px;
+  font-size: 18px;
+  text-align: center;
+}
+#nyawa[data-love="4"]::before { content: "❤️❤️❤️❤️"; }
+#nyawa[data-love="3"]::before { content: "❤️❤️❤️"; }
+#nyawa[data-love="2"]::before { content: "❤️❤️"; }
+#nyawa[data-love="1"]::before { content: "❤️"; }
+#nyawa[data-love="0"]::before { content: ""; }
+
+
+
+#mulai-lagi{
+  padding: 8px;
+  background-color: #F5AFAF;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
